@@ -57,6 +57,7 @@ public class Main extends Activity {
         gap(root);
         row(root, b("Volumen\n+", 1016, DARK), b("Sin\nsonido", 1013, DARK), b("Canal\n+", 1032, DARK));
         row(root, b("Volumen\n−", 1017, DARK), b("Play", 1025, DARK), b("Canal\n−", 1033, DARK));
+        row(root, b("Teletexto", 1060, DARK));
         gap(root);
         row(root, b("Menú", 1048, DARK), b("▲", 1020, DARK), b("Menú 2", 1066, DARK));
         row(root, b("◀", 1021, DARK), b("OK", 1053, BLUE), b("▶", 1022, DARK));

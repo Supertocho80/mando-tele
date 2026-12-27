@@ -14,7 +14,7 @@ App de Android para manejar por wifi un televisor con plataforma Vestel (Telefun
 
 ## ✨ Funciones
 
-- Encendido, volumen, canales, flechas, menú y números.
+- Encendido, volumen, canales, flechas, menú, teletexto y números.
 - Abre YouTube y Netflix.
 - Las teclas de volumen del móvil controlan la tele.
 - Busca la tele en la red local, y la vuelve a buscar si cambia de IP.

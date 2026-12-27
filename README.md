@@ -16,7 +16,7 @@ The app's interface is in Spanish.
 
 ## ✨ Features
 
-- Power, volume, channels, arrows, menu and number keys.
+- Power, volume, channels, arrows, menu, teletext and number keys.
 - Opens YouTube and Netflix.
 - The phone's volume buttons control the TV.
 - Finds the TV on the local network, and searches again if its IP changes.
